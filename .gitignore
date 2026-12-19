@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.obj
+main
+.vs/
+x64/
+Debug/
+Release/
